@@ -19,7 +19,7 @@ This repository includes the following sections:
 
 ```text
 .
-├── assignments/      # Course assignments
-├── projects/         # Practical projects
+├── assignments or project/      # Course assignments
+├── books/         # Practical projects
 ├── docs/             # Documentation and reports
 └── papers/           # Course papers and academic materials
