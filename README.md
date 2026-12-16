@@ -1,5 +1,7 @@
 # Multimedia Systems | Course Assignments, Projects, and Academic Documents
 
+**Supervisor:** [Dr. Nader Karimi](https://people.iut.ac.ir/en/nader-karimi) — [Official IUT Profile](https://people.iut.ac.ir/en/nader-karimi)
+
 This repository is a curated collection of assignments, projects, documentation, and academic papers from the **Multimedia Systems** course during my **Master’s studies at Isfahan University of Technology**. It reflects my learning journey in this course, developed under the supervision and guidance of **Dr. Nader Karimi**, and shaped by curiosity, practice, and consistent effort.
 
 The purpose of this repository is to preserve and organize my educational experience, document the projects I completed, and provide a useful reference for reviewing concepts, revisiting assignments, and continuing my learning in the field of multimedia systems.
